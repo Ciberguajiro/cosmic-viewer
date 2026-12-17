@@ -3,7 +3,11 @@
 use super::ItemPriority;
 use cosmic::Element;
 
-/// A toolbar item with priority for responsive handling
+/// A toolbar item with priority for responsive handling.
+///
+/// The item only carries the rendered control; input, clipboard events and
+/// accessibility are forwarded through the toolbar container to the child
+/// widget, so this crate stays independent of application clipboard types.
 pub struct ToolbarItem<'a, Message> {
     pub element: Element<'a, Message>,
     pub priority: ItemPriority,

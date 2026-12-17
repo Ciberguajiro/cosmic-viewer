@@ -12,6 +12,7 @@ license.workspace = true
 
 [dependencies]
 libcosmic.workspace = true
+iced_accessibility.workspace = true
 
 [lints]
 workspace = true

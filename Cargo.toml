@@ -28,6 +28,7 @@ unused = { level = "warn", priority = -1 }
 dead_code = "warn"
 
 [workspace.dependencies]
+iced_accessibility = { git = "https://github.com/pop-os/libcosmic.git", package = "iced_accessibility" }
 fast_image_resize = { version = "6.0.0", features = ["image"] }
 image = { version = "0.25.9", features = [
   "png",
